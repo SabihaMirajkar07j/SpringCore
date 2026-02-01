@@ -1,0 +1,108 @@
+<!-- <?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+    http://www.springframework.org/schema/beans/spring-beans.xsd
+    http://www.springframework.org/schema/context
+    http://www.springframework.org/schema/context/spring-context.xsd">
+	<context:annotation-config />
+	<bean id="e1" class="com.itp.model.Engine">
+		<constructor-arg value="1.5"></constructor-arg>
+		<constructor-arg value="1500"></constructor-arg>
+		<constructor-arg value="Honda"></constructor-arg>
+		<constructor-arg value="Petrol"></constructor-arg>
+	</bean>
+
+
+
+	<bean id="engine" class="com.itp.model.Engine">
+		<property name="engineCapacity">
+			<value>2.5</value>
+		</property>
+
+		<property name="engineType">
+			<value>Diesel</value>
+		</property>
+
+		<property name="torque">
+			<value>2500</value>
+		</property>
+
+		<property name="engineMfgName">
+			<value>Toyota</value>
+		</property>
+
+	</bean>
+
+
+	<bean id="g1" class="com.itp.model.Gear">
+		<constructor-arg value="6"></constructor-arg>
+		<constructor-arg value="Tata"></constructor-arg>
+		<constructor-arg value="Automatic"></constructor-arg>
+	</bean>
+
+	<bean id="gear" class="com.itp.model.Gear" scope="prototype">
+		<property name="gearLever">
+			<value>8</value>
+		</property>
+
+		<property name="gearMfgName">
+			<value>Mahindra</value>
+		</property>
+
+		<property name="gearType">
+			<value>Manual</value>
+		</property>
+	</bean>
+	
+
+
+
+	<bean id="c1" class="com.itp.model.Car">
+		<constructor-arg value="Q3"></constructor-arg>
+		<constructor-arg value="Audi"></constructor-arg>
+		<constructor-arg value="100.0"></constructor-arg>
+		<constructor-arg value="Black"></constructor-arg>
+		<constructor-arg ref="e1"></constructor-arg>
+		<constructor-arg ref="g1"></constructor-arg>
+	</bean>
+	
+		
+	<bean id="c2" class="com.itp.model.Car" autowire="byName">
+		<property name="carModelName">
+			<value>City</value>
+		</property>
+
+		<property name="carMfgName">
+			<value>Honda</value>
+		</property>
+
+		<property name="carPrice">
+			<value>50.0</value>
+		</property>
+		
+		<property name="carColor">
+			<value>White</value>
+		</property>
+
+		<property name="engine" ref="e2"></property>
+
+		<property name="gear" ref="g2"></property>
+	</bean>
+	
+	<bean id="p1" class="com.itp.model.Player"> init-method="opener" destroy-method="tailender"
+		<property name="jno">
+			<value>18</value>
+		</property>
+
+		<property name="pname">
+			<value>Virat</value>
+		</property>
+
+		<property name="mp">
+			<value>100</value>
+		</property>
+	</bean>
+	
+</beans> -->
